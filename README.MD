@@ -29,16 +29,16 @@ pip install mlbenchkit
 
 ### With PyTorch benchmarks
 ```bash
-
 # With PyTorch benchmarks
 pip install "mlbenchkit[torch]"
-
+```
+```bash
 ## With scikit-learn benchmark
 pip install "mlbenchkit[sklearn]"
-
+```
+```bash
 ## Everything
 pip install "mlbenchkit[torch,sklearn]"
-
 ```
 
 ## How to use it?
@@ -51,11 +51,16 @@ mlbench specs
 
 ```bash
 mlbench run
+```
+
+```bash
 # Run with sklearn benchmark:
 mlbench run --with-sklearn
+```
+
+```bash
 ## Customize workload:
 mlbench run --cpu-N 2048 --gpu-N 4096 --iters 50 --warmup 20 --gpu-dtype float16
-
 ```
 
 

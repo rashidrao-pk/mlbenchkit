@@ -49,9 +49,5 @@ Issues = "https://github.com/rashidrao-pk/mlbenchkit/issues"
 [project.scripts]
 mlbench = "mlbenchkit.cli:main"
 
-[tool.setuptools]
-package-dir = {"" = "src"}
-
 [tool.setuptools.packages.find]
-where = ["src"]
 include = ["mlbenchkit*"]

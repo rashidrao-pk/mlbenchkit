@@ -1,0 +1,57 @@
+{
+  "specs": {
+    "hostname": "Rashid-Unito",
+    "os": "Windows 10",
+    "os_version": "10.0.26100",
+    "architecture": "AMD64",
+    "cpu_model": "13th Gen Intel(R) Core(TM) i9-13900H",
+    "cpu_advertised": "2.9950 GHz",
+    "cores_physical": 14,
+    "cores_logical": 20,
+    "cpu_freq_current_mhz": 2600.0,
+    "cpu_freq_max_mhz": 2600.0,
+    "cpu_freq_min_mhz": null,
+    "ram_total_gb": 15.73,
+    "ram_available_gb": 1.53,
+    "ram_used_gb": 14.19,
+    "ram_percent": 90.2
+  },
+  "accelerator": {
+    "device": "cuda",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch_version": "2.2.0",
+    "cuda_version": "12.1",
+    "cudnn_version": 8801,
+    "gpu_details": {
+      "device_index": 0,
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "compute_capability": "8.9",
+      "vram_total_gb": 8.0,
+      "multi_processor_count": 36,
+      "max_threads_per_multiprocessor": 1536,
+      "max_threads_per_block": null,
+      "warp_size": null,
+      "clock_rate_khz": null,
+      "memory_clock_rate_khz": null,
+      "memory_bus_width_bits": null,
+      "vram_allocated_gb": 0.0,
+      "vram_reserved_gb": 0.0,
+      "vram_max_allocated_gb": 0.1017,
+      "vram_max_reserved_gb": 0.1133
+    }
+  },
+  "benchmarks": {
+    "cpu_matmul": {
+      "N": 2048,
+      "dtype": "float32",
+      "avg_ms": 79.26880799999999,
+      "tflops": 0.2167292484579811
+    },
+    "gpu_matmul": {
+      "N": 4096,
+      "dtype": "float16",
+      "avg_ms": 3.6204939999999652,
+      "tflops": 37.961381367294436
+    }
+  }
+}

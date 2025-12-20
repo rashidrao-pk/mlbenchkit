@@ -3,8 +3,13 @@ README.md
 pyproject.toml
 mlbenchkit/__init__.py
 mlbenchkit/benchmarks.py
+mlbenchkit/cacheinfo.py
 mlbenchkit/cli.py
+mlbenchkit/compare.py
+mlbenchkit/hwinfo.py
+mlbenchkit/score.py
 mlbenchkit/specs.py
+mlbenchkit/storage.py
 mlbenchkit/utils.py
 mlbenchkit.egg-info/PKG-INFO
 mlbenchkit.egg-info/SOURCES.txt

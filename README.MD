@@ -29,15 +29,16 @@ pip install mlbenchkit
 
 ### With PyTorch benchmarks
 ```bash
-# With PyTorch benchmarks
 pip install "mlbenchkit[torch]"
 ```
+### With scikit-learn benchmark
+
 ```bash
-## With scikit-learn benchmark
 pip install "mlbenchkit[sklearn]"
 ```
+### Install with Everything
+
 ```bash
-## Everything
 pip install "mlbenchkit[torch,sklearn]"
 ```
 
@@ -53,14 +54,38 @@ mlbench specs
 mlbench run
 ```
 
+### Run with sklearn benchmark:
 ```bash
-# Run with sklearn benchmark:
 mlbench run --with-sklearn
 ```
 
+### Customize workload:
 ```bash
-## Customize workload:
 mlbench run --cpu-N 2048 --gpu-N 4096 --iters 50 --warmup 20 --gpu-dtype float16
 ```
 
+### GET SPECS
+```bash
+mlbench specs
+mlbench specs --full
+mlbench specs --full --disk-size-mb 2048
+```
+
+### RUN TEST
+```bash
+mlbench run --with-sklearn --with-disk
+```
+
+### SCORE IT
+
+```bash
+mlbench score bench_outputs/mlbench_<hostname>_<timestamp>.json
+```
+
+### COMPARE REPORTS FROM MACHINES
+```bash
+mlbench compare file1.json file2.json file3.json
+mlbench compare file1.json file2.json file3.json --out compare_report.json
+mlbench compare file1.json file2.json file3.json --baselines baselines.json --weights weights.json
+```
 

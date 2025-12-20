@@ -1,0 +1,7 @@
+{
+  "cpu_tflops": 1.0,
+  "gpu_tflops": 10.0,
+  "disk_read_mb_s": 1000.0,
+  "disk_write_mb_s": 1000.0,
+  "rf_seconds": 5.0
+}

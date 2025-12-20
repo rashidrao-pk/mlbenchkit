@@ -1,0 +1,77 @@
+{
+  "tool": {
+    "name": "mlbenchkit",
+    "version": "N/A"
+  },
+  "timestamp": "2025-12-20T02:04:04.346264Z",
+  "specs": {
+    "hostname": "Rashid-Unito",
+    "os": "Windows 10",
+    "os_version": "10.0.26100",
+    "architecture": "AMD64",
+    "cpu_model": "13th Gen Intel(R) Core(TM) i9-13900H",
+    "cpu_advertised": "2.9950 GHz",
+    "cores_physical": 14,
+    "cores_logical": 20,
+    "cpu_freq_current_mhz": 2600.0,
+    "cpu_freq_max_mhz": 2600.0,
+    "cpu_freq_min_mhz": "N/A",
+    "ram_total_gb": 15.73,
+    "ram_available_gb": 0.51,
+    "ram_used_gb": 15.22,
+    "ram_percent": 96.8
+  },
+  "accelerator": {
+    "device": "cuda",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch_version": "2.2.0",
+    "cuda_version": "12.1",
+    "cudnn_version": 8801,
+    "device_index": 0,
+    "compute_capability": "8.9",
+    "vram_total_gb": 8.0,
+    "multi_processor_count": 36,
+    "warp_size": "N/A",
+    "note": "N/A"
+  },
+  "benchmarks": [
+    {
+      "name": "torch_matmul",
+      "device": "cpu",
+      "N": 2048,
+      "dtype": "float32",
+      "avg_ms": 71.825178,
+      "tflops": 0.23919006763895528
+    },
+    {
+      "name": "torch_matmul",
+      "device": "cuda",
+      "N": 4096,
+      "dtype": "float16",
+      "avg_ms": 3.650340000000014,
+      "tflops": 37.65100058405504,
+      "vram_allocated_gb": 0.1017,
+      "vram_reserved_gb": 0.1133,
+      "vram_max_allocated_gb": 0.1017,
+      "vram_max_reserved_gb": 0.1133
+    },
+    {
+      "name": "sklearn_rf_train",
+      "n_samples": 5000,
+      "n_features": 50,
+      "n_estimators": 200,
+      "seconds": 1.8717357000000021
+    },
+    {
+      "name": "disk_benchmark",
+      "file_size_mb": 1024,
+      "block_size_kb": 1024,
+      "fsync": true,
+      "write_seconds": 3.664219799999998,
+      "write_mb_s": 279.45921803053426,
+      "read_seconds": 2.8221200999999994,
+      "read_mb_s": 362.84777533032707,
+      "checksum_sha256": "0d79c1e829d2991b"
+    }
+  ]
+}
